@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "packageName": "app.todok.pocket",
-  "versionCode": 16,
-  "versionName": "0.6.5-test",
+  "versionCode": 17,
+  "versionName": "0.6.6-test",
   "minSdk": 26,
-  "apkUrl": "https://raw.githubusercontent.com/COCOnuttooo/todok-app-updates/main/downloads/todok-0.6.5-test.apk",
-  "sha256": "77baf0ac4c1b75e54fce08bb2ee22012308423f61972a59ee77a443f1b49689d",
-  "sizeBytes": 9033671,
+  "apkUrl": "https://raw.githubusercontent.com/COCOnuttooo/todok-app-updates/main/downloads/todok-0.6.6-test.apk",
+  "sha256": "d9752f714c317c35ef37bd5b051a9939e76245412564ed1537eaaea5d9d47b26",
+  "sizeBytes": 9035031,
   "notes": "말랑 버튼 테마 추가 · 스타일 선택, 효과음과 누르기·복원 동작"
 }

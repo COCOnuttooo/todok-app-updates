@@ -1,8 +1,8 @@
 # 토독 앱 업데이트
 
-현재 버전: **0.6.5-test**
+현재 버전: **0.6.6-test**
 
-[APK 받기](https://raw.githubusercontent.com/COCOnuttooo/todok-app-updates/main/downloads/todok-0.6.5-test.apk)
+[APK 받기](https://raw.githubusercontent.com/COCOnuttooo/todok-app-updates/main/downloads/todok-0.6.6-test.apk)
 
 기존 앱을 삭제하지 말고 업데이트하세요. Android 8 이상용 테스트 앱입니다.
 
