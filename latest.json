@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "packageName": "app.todok.pocket",
+  "versionCode": 10,
+  "versionName": "0.5.0-test",
+  "minSdk": 26,
+  "apkUrl": "https://raw.githubusercontent.com/COCOnuttooo/todok-app-updates/main/downloads/todok-0.5.0-test.apk",
+  "sha256": "6489fa244de1d4207e08a7b8eb6b5af50e6d9616c8b6182f3aa489abbe408c97",
+  "sizeBytes": 4315758,
+  "notes": "종이 테마 추가 · 재질과 색 선택, 소리와 구김 동작 설정"
+}
