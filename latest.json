@@ -7,5 +7,5 @@
   "apkUrl": "https://raw.githubusercontent.com/COCOnuttooo/todok-app-updates/main/downloads/todok-0.6.6-test.apk",
   "sha256": "d9752f714c317c35ef37bd5b051a9939e76245412564ed1537eaaea5d9d47b26",
   "sizeBytes": 9035031,
-  "notes": "말랑 버튼 테마 추가 · 스타일 선택, 효과음과 누르기·복원 동작"
+  "notes": "앱을 열면 새 버전을 자동 확인하고 안내해요. 나중에를 누르면 같은 버전 안내를 하루 동안 숨겨요. 화면 정리와 테마 애니메이션·소리 미리보기도 포함돼요."
 }
