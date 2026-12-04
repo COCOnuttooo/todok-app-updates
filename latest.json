@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "packageName": "app.todok.pocket",
-  "versionCode": 19,
-  "versionName": "0.6.8-test",
+  "versionCode": 20,
+  "versionName": "0.6.9-test",
   "minSdk": 26,
-  "apkUrl": "https://raw.githubusercontent.com/COCOnuttooo/todok-app-updates/main/downloads/todok-0.6.8-test.apk",
-  "sha256": "bb95fed0d58836aa86887f07d99a1269e5074ff0f8e4be483cfeba059ebc507a",
-  "sizeBytes": 10766970,
-  "notes": "말랑 버튼 테마 추가 · 스타일 선택, 효과음과 누르기·복원 동작"
+  "apkUrl": "https://raw.githubusercontent.com/COCOnuttooo/todok-app-updates/main/downloads/todok-0.6.9-test.apk",
+  "sha256": "d986e71075d0ae75a0fbecb8404a5f4aa1a3e4060fe728f50f7c31606ab7953d",
+  "sizeBytes": 20128539,
+  "notes": "AdMob 테스트 보상형 광고 연동 · 보상 확인 시 선택한 테마 6시간 해금 · 해금 상태 저장 및 이용 중 만료 보호"
 }
