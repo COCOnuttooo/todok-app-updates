@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "packageName": "app.todok.pocket",
-  "versionCode": 22,
-  "versionName": "0.6.11-test",
+  "versionCode": 23,
+  "versionName": "0.6.12-test",
   "minSdk": 26,
-  "apkUrl": "https://raw.githubusercontent.com/COCOnuttooo/todok-app-updates/main/downloads/todok-0.6.11-test.apk",
-  "sha256": "65da0893f0244c4d15cec1c4e949c37933df90ac3d82209707028fab503c6830",
-  "sizeBytes": 20129035,
-  "notes": "영문 로고를 Todok.으로 변경 · 테마·설정 하단 고정 버튼 유지"
+  "apkUrl": "https://raw.githubusercontent.com/COCOnuttooo/todok-app-updates/main/downloads/todok-0.6.12-test.apk",
+  "sha256": "3b358b340c936ff52a1ad5c85af13bb2270abd4070d6296312543508182286df",
+  "sizeBytes": 20131311,
+  "notes": "기본 톡 5종 최대 음량 확대 · 음악 플레이어와 효과음 비교 · 미리보기 음량 조절 · 소리만 듣기 문구 고정"
 }
