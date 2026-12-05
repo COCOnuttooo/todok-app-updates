@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "packageName": "app.todok.pocket",
-  "versionCode": 26,
-  "versionName": "0.6.15-test",
+  "versionCode": 27,
+  "versionName": "0.6.16-test",
   "minSdk": 26,
-  "apkUrl": "https://raw.githubusercontent.com/COCOnuttooo/todok-app-updates/main/downloads/todok-0.6.15-test.apk",
-  "sha256": "1bf57f1fa8e417590e4c8805ef451e280b269bf5cc27679921e9ce46c7b1255a",
-  "sizeBytes": 20132747,
-  "notes": "메인 화면 전체화면 바로가기 · 한 개·여러 개 빠른 전환 · 전체화면에서는 나가기 버튼만 표시"
+  "apkUrl": "https://raw.githubusercontent.com/COCOnuttooo/todok-app-updates/main/downloads/todok-0.6.16-test.apk",
+  "sha256": "2c6890660b6ff8d792677b56165de77e6caf5f137ca028495565476d775213f2",
+  "sizeBytes": 20132939,
+  "notes": "테마별 한 개 크기 지원 · 확대 이미지가 타일과 선택 미리보기 틀 밖으로 나오는 문제 수정"
 }
