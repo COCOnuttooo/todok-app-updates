@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "packageName": "app.todok.pocket",
-  "versionCode": 24,
-  "versionName": "0.6.13-test",
+  "versionCode": 25,
+  "versionName": "0.6.14-test",
   "minSdk": 26,
-  "apkUrl": "https://raw.githubusercontent.com/COCOnuttooo/todok-app-updates/main/downloads/todok-0.6.13-test.apk",
-  "sha256": "59e46d5682704b2909e2835f2f3fb5333ce523cc14973fa8041ded56690774e3",
-  "sizeBytes": 20132023,
-  "notes": "진동 5단계로 확대 · 강하게·아주 강하게 추가 · 뽁뽁이와 테마 진동의 유지 시간 강화"
+  "apkUrl": "https://raw.githubusercontent.com/COCOnuttooo/todok-app-updates/main/downloads/todok-0.6.14-test.apk",
+  "sha256": "db24c0359cd333cf604cad2fff825e67dc9b2b05ab8ce3f37514a610dc01a29e",
+  "sizeBytes": 20132223,
+  "notes": "설정창 상단 잘림 수정 · 화면 위아래 안전 여백 반영 · 제목과 완료 버튼 고정 유지"
 }
