@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "packageName": "app.todok.pocket",
-  "versionCode": 23,
-  "versionName": "0.6.12-test",
+  "versionCode": 24,
+  "versionName": "0.6.13-test",
   "minSdk": 26,
-  "apkUrl": "https://raw.githubusercontent.com/COCOnuttooo/todok-app-updates/main/downloads/todok-0.6.12-test.apk",
-  "sha256": "3b358b340c936ff52a1ad5c85af13bb2270abd4070d6296312543508182286df",
-  "sizeBytes": 20131311,
-  "notes": "기본 톡 5종 최대 음량 확대 · 음악 플레이어와 효과음 비교 · 미리보기 음량 조절 · 소리만 듣기 문구 고정"
+  "apkUrl": "https://raw.githubusercontent.com/COCOnuttooo/todok-app-updates/main/downloads/todok-0.6.13-test.apk",
+  "sha256": "59e46d5682704b2909e2835f2f3fb5333ce523cc14973fa8041ded56690774e3",
+  "sizeBytes": 20132023,
+  "notes": "진동 5단계로 확대 · 강하게·아주 강하게 추가 · 뽁뽁이와 테마 진동의 유지 시간 강화"
 }
