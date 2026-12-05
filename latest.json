@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "packageName": "app.todok.pocket",
-  "versionCode": 30,
-  "versionName": "0.6.19-test",
+  "versionCode": 31,
+  "versionName": "0.6.20-test",
   "minSdk": 26,
-  "apkUrl": "https://raw.githubusercontent.com/COCOnuttooo/todok-app-updates/main/downloads/todok-0.6.19-test.apk",
-  "sha256": "a739ca3b222e68c05e576a97cca58114418010ad16aa60af0aa3367120daf339",
-  "sizeBytes": 20136567,
-  "notes": "테마 선택과 꾸미기 버튼 분리 · 팔레트에서 색과 재질 바로 변경 · 테마별 자동 저장"
+  "apkUrl": "https://raw.githubusercontent.com/COCOnuttooo/todok-app-updates/main/downloads/todok-0.6.20-test.apk",
+  "sha256": "da11ea6b2c46ef45de64dd3089ead6dc5a3f4e847a777b034164763595b52806",
+  "sizeBytes": 23483074,
+  "notes": "비누 테마 추가 · 스타일 선택, 효과음과 누르기·복원 동작"
 }
