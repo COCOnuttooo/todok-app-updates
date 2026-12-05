@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "packageName": "app.todok.pocket",
-  "versionCode": 25,
-  "versionName": "0.6.14-test",
+  "versionCode": 26,
+  "versionName": "0.6.15-test",
   "minSdk": 26,
-  "apkUrl": "https://raw.githubusercontent.com/COCOnuttooo/todok-app-updates/main/downloads/todok-0.6.14-test.apk",
-  "sha256": "db24c0359cd333cf604cad2fff825e67dc9b2b05ab8ce3f37514a610dc01a29e",
-  "sizeBytes": 20132223,
-  "notes": "설정창 상단 잘림 수정 · 화면 위아래 안전 여백 반영 · 제목과 완료 버튼 고정 유지"
+  "apkUrl": "https://raw.githubusercontent.com/COCOnuttooo/todok-app-updates/main/downloads/todok-0.6.15-test.apk",
+  "sha256": "1bf57f1fa8e417590e4c8805ef451e280b269bf5cc27679921e9ce46c7b1255a",
+  "sizeBytes": 20132747,
+  "notes": "메인 화면 전체화면 바로가기 · 한 개·여러 개 빠른 전환 · 전체화면에서는 나가기 버튼만 표시"
 }
