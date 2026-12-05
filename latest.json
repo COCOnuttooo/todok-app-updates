@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "packageName": "app.todok.pocket",
-  "versionCode": 21,
-  "versionName": "0.6.10-test",
+  "versionCode": 22,
+  "versionName": "0.6.11-test",
   "minSdk": 26,
-  "apkUrl": "https://raw.githubusercontent.com/COCOnuttooo/todok-app-updates/main/downloads/todok-0.6.10-test.apk",
-  "sha256": "3e854d23b4913faa265dbbc9058306ef7c29291751a9f1f9b7de2761790b2088",
-  "sizeBytes": 20129039,
-  "notes": "테마 사용하기·광고·연장 버튼 하단 고정 · 설정 완료 버튼 추가 · 내용만 스크롤되도록 개선"
+  "apkUrl": "https://raw.githubusercontent.com/COCOnuttooo/todok-app-updates/main/downloads/todok-0.6.11-test.apk",
+  "sha256": "65da0893f0244c4d15cec1c4e949c37933df90ac3d82209707028fab503c6830",
+  "sizeBytes": 20129035,
+  "notes": "영문 로고를 Todok.으로 변경 · 테마·설정 하단 고정 버튼 유지"
 }
