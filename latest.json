@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "packageName": "app.todok.pocket",
-  "versionCode": 27,
-  "versionName": "0.6.16-test",
+  "versionCode": 28,
+  "versionName": "0.6.17-test",
   "minSdk": 26,
-  "apkUrl": "https://raw.githubusercontent.com/COCOnuttooo/todok-app-updates/main/downloads/todok-0.6.16-test.apk",
-  "sha256": "2c6890660b6ff8d792677b56165de77e6caf5f137ca028495565476d775213f2",
-  "sizeBytes": 20132939,
-  "notes": "테마별 한 개 크기 지원 · 확대 이미지가 타일과 선택 미리보기 틀 밖으로 나오는 문제 수정"
+  "apkUrl": "https://raw.githubusercontent.com/COCOnuttooo/todok-app-updates/main/downloads/todok-0.6.17-test.apk",
+  "sha256": "e23d31f7e3595b08fcb78f4bb3d14ba9867440b02b895cb2378b55f856397ae6",
+  "sizeBytes": 20134235,
+  "notes": "이미지 채우기 자동 맞춤 · 움직임 전체가 잘리지 않도록 확대 제한 · 선택 미리보기에도 동일 적용"
 }
