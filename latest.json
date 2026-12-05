@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "packageName": "app.todok.pocket",
-  "versionCode": 29,
-  "versionName": "0.6.18-test",
+  "versionCode": 30,
+  "versionName": "0.6.19-test",
   "minSdk": 26,
-  "apkUrl": "https://raw.githubusercontent.com/COCOnuttooo/todok-app-updates/main/downloads/todok-0.6.18-test.apk",
-  "sha256": "02b62879f0caa64c822ea2493c8d91dbe4db012108eba5cca05761019b1c1361",
-  "sizeBytes": 20134451,
-  "notes": "이미지 채우기 확대 복원 · 타일 개수와 간격 유지 · 화면 가장자리 여백과 선택 미리보기 분리"
+  "apkUrl": "https://raw.githubusercontent.com/COCOnuttooo/todok-app-updates/main/downloads/todok-0.6.19-test.apk",
+  "sha256": "a739ca3b222e68c05e576a97cca58114418010ad16aa60af0aa3367120daf339",
+  "sizeBytes": 20136567,
+  "notes": "테마 선택과 꾸미기 버튼 분리 · 팔레트에서 색과 재질 바로 변경 · 테마별 자동 저장"
 }
