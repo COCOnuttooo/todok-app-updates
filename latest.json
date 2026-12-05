@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "packageName": "app.todok.pocket",
-  "versionCode": 20,
-  "versionName": "0.6.9-test",
+  "versionCode": 21,
+  "versionName": "0.6.10-test",
   "minSdk": 26,
-  "apkUrl": "https://raw.githubusercontent.com/COCOnuttooo/todok-app-updates/main/downloads/todok-0.6.9-test.apk",
-  "sha256": "d986e71075d0ae75a0fbecb8404a5f4aa1a3e4060fe728f50f7c31606ab7953d",
-  "sizeBytes": 20128539,
-  "notes": "AdMob 테스트 보상형 광고 연동 · 보상 확인 시 선택한 테마 6시간 해금 · 해금 상태 저장 및 이용 중 만료 보호"
+  "apkUrl": "https://raw.githubusercontent.com/COCOnuttooo/todok-app-updates/main/downloads/todok-0.6.10-test.apk",
+  "sha256": "3e854d23b4913faa265dbbc9058306ef7c29291751a9f1f9b7de2761790b2088",
+  "sizeBytes": 20129039,
+  "notes": "테마 사용하기·광고·연장 버튼 하단 고정 · 설정 완료 버튼 추가 · 내용만 스크롤되도록 개선"
 }
